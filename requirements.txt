@@ -1,0 +1,13 @@
+requests
+pandas
+numpy
+psycopg2-binary
+sqlalchemy
+python-dotenv
+tqdm
+beautifulsoup4
+lxml
+scikit-learn
+openai
+fastapi
+uvicorn
